@@ -1,3 +1,3 @@
 PASS RAM | 2304 command/address cases | 9243 output checks | 17 write collisions | 18/18 bins
-MATCH Icarus and Verilator summaries
+MATCH Icarus RTL, Verilator RTL and Icarus netlist summaries
 DETECTED RAM A mismatch

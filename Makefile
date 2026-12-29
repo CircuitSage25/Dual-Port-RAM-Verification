@@ -1,7 +1,7 @@
 .PHONY: verify clean synth
 verify: build/obj/Vtop
-	python3 scripts/verify.py
 	$(MAKE) synth
+	python3 scripts/verify.py
 
 synth:
 	python3 scripts/synth.py

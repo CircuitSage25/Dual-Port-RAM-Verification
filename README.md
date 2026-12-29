@@ -41,11 +41,13 @@ The scoreboard samples an independent array, applies A then B to the model and c
 
 ```text
 PASS RAM | 2304 command/address cases | 9243 output checks | 17 write collisions | 18/18 bins
-MATCH Icarus and Verilator summaries
+MATCH Icarus RTL, Verilator RTL and Icarus netlist summaries
 DETECTED RAM A mismatch
 ```
 
-The recorded run used Icarus 12.0, Verilator 5.054 and Yosys 0.52. The [runner](scripts/verify.py) requires a passing clean run and the intended failure in a separate fault run. The [synthesis script](scripts/synth.py) runs Yosys on the RTL alone. Generic cell counts depend on the Yosys version.
+The [runner](scripts/verify.py) applies the same scoreboard to the RTL in two simulators and to the Yosys netlist in Icarus. Each run must pass all 9,243 output comparisons. The generic netlist implements the array as 128 flip-flops, so the collision policy is checked after synthesis as well.
+
+The recorded run used Icarus 12.0, Verilator 5.054 and Yosys 0.52. The negative control must fail with the expected A-port diagnostic. The [synthesis script](scripts/synth.py) runs Yosys on the RTL alone. Generic cell counts depend on the Yosys version.
 
 ## Reproduce the run
 
