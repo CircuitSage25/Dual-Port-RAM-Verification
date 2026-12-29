@@ -1,0 +1,35 @@
+[size] 1490 509
+[pos] 20 20
+*-13.99296911 48000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[timestart] 0
+[sst_width] 1
+[signals_width] 316
+[sst_expanded] 0
+@200
+-Stimulus
+@28
+top.clk
+@28
+top.reset
+@28
+top.ena
+@28
+top.wea
+@22
+top.aa[3:0]
+@22
+top.da[7:0]
+@28
+top.enb
+@28
+top.web
+@22
+top.ab[3:0]
+@22
+top.db[7:0]
+@200
+-Readback
+@22
+top.qa[7:0]
+@22
+top.qb[7:0]

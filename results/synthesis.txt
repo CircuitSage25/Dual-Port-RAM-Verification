@@ -1,0 +1,12 @@
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+default | 623 generic cells
+  $_ANDNOT_ 18
+  $_AND_ 1
+  $_DFFE_PP_ 128
+  $_MUX_ 368
+  $_NAND_ 6
+  $_NOR_ 2
+  $_ORNOT_ 25
+  $_OR_ 55
+  $_SDFFE_PP0P_ 16
+  $_XOR_ 4

@@ -1,0 +1,2 @@
+SystemVerilog verification of dual-port RAM with concurrent reads and writes, same-address collisions, and scoreboard checks.
+systemverilog verilog dual-port-ram memory-design design-verification scoreboard functional-coverage verilator yosys
